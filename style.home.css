@@ -1,0 +1,171 @@
+/* Fundo do painel */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+  background: url('imagens/BG.png') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  box-sizing: border-box;
+  padding-top: 70px; /* espaço para o header fixo */
+}
+
+/* Container principal */
+.container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header fixo no topo — mesmo da segunda tela */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 150px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 30px;
+  box-sizing: border-box;
+  z-index: 1000;
+  border-bottom: 2px solid #a5d0ff;
+  color: #3b59ce;
+}
+
+header img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
+header h1 {
+  font-weight: 500;
+  font-size: 3.5rem;
+  margin: 0;
+  color: #3b59ce;
+}
+
+header h1 span {
+  font-weight: 800;
+}
+
+/* Navegação */
+nav {
+  margin: 20px 0;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  gap: 15px;
+}
+
+nav button {
+  background: white;
+  color: #2c60f9;
+  border: none;
+  padding: 15px 35px;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+nav button:hover {
+  background-color: #cbd5e1;
+}
+
+/* Container da tabela */
+.table-container {
+  width: 90%;
+  max-width: 1200px;
+  height: calc(100vh - 200px);
+  overflow-y: auto;
+  display: flex;
+  justify-content: center;
+}
+
+/* Tabela flutuante */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1.5rem;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 10px;
+  backdrop-filter: blur(5px);
+}
+
+/* Células da tabela */
+th, td {
+  padding: 20px 25px;
+  border: 1px solid rgba(255,255,255,0.6);
+  text-align: center;
+  color: white;
+  background-color: rgba(0,0,0,0.3);
+}
+
+th {
+  background-color: rgba(255,255,255,0.8);
+  color: #2c60f9;
+  font-weight: 600;
+}
+
+td.actions {
+  background-color: rgba(0,0,0,0.3);
+}
+
+td.actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin: 0 8px;
+}
+
+td.actions button img {
+  width: 36px;
+  height: 36px;
+  transition: filter 0.2s ease;
+}
+
+td.actions button:hover img {
+  filter: invert(0.8) sepia(1) saturate(4) hue-rotate(180deg);
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  header img {
+    width: 40px;
+    height: 40px;
+  }
+
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  table, th, td {
+    font-size: 1.2rem;
+  }
+
+  td.actions button img {
+    width: 28px;
+    height: 28px;
+  }
+}

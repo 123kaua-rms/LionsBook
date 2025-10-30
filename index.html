@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Loja</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Fundo da tela -->
+  <div class="background" id="BG"></div>s
+
+  <!-- Área de login flutuante -->
+  <div class="login-area">
+    <div class="icon">
+      <img src="imagens/Group.png" alt="Carrinho" />
+    </div>
+
+    <form id="loginForm">
+      <div class="input-group">
+        <img src="imagens/user.png" alt="USERNAME" class="input-icon" />
+        <input type="text" id="username" placeholder="USERNAME" required />
+      </div>
+
+      <div class="input-group">
+        <img src="imagens/lock.png" alt="PASSWORD" class="input-icon" />
+        <input type="password" id="password" placeholder="PASSWORD" required />
+      </div>
+
+      <button type="submit">LOGIN</button>
+      <a href="#" class="forgot">Forgot password?</a>
+      <div id="message" class="message"></div>
+    </form>
+  </div>
+
+  <!-- Script separado -->
+  <script src="script.js"></script>
+</body>
+</html>

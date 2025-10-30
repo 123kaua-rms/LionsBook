@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Painel LionBook</title>
+  <link rel="stylesheet" href="style.home.css" />
+</head>
+<body>
+  <div class="container">
+
+    <!-- Cabeçalho branco -->
+    <header class="header-topo">
+      <img src="imagens/logo.png" alt="LionBook Logo" class="logo" />
+      <h1>LionBook</h1>
+    </header>
+
+    <nav>
+      <button id="novoLivro">NOVO LIVRO</button>
+      <button id="estoque">ESTOQUE</button>
+    </nav>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>TÍTULO</th>
+          <th>AÇÃO</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>120</td>
+          <td>A Volta ao Mundo em 80 Dias</td>
+          <td class="actions">
+            <button title="Editar"><img src="imagens/edit.png" alt="Editar" /></button>
+            <button title="Excluir"><img src="imagens/delete.png" alt="Excluir" /></button>
+          </td>
+        </tr>
+        <tr>
+          <td>456</td>
+          <td>O velho e o menino</td>
+          <td class="actions">
+            <button title="Editar"><img src="imagens/edit.png" alt="Editar" /></button>
+            <button title="Excluir"><img src="imagens/delete.png" alt="Excluir" /></button>
+          </td>
+        </tr>
+        <tr>
+          <td>987</td>
+          <td>As coisas que você só vê quando desacelera</td>
+          <td class="actions">
+            <button title="Editar"><img src="imagens/edit.png" alt="Editar" /></button>
+            <button title="Excluir"><img src="imagens/delete.png" alt="Excluir" /></button>
+          </td>
+        </tr>
+        <tr>
+          <td>321</td>
+          <td>O Homem que Calculava</td>
+          <td class="actions">
+            <button title="Editar"><img src="imagens/edit.png" alt="Editar" /></button>
+            <button title="Excluir"><img src="imagens/delete.png" alt="Excluir" /></button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="script.home.js"></script>
+</body>
+</html>

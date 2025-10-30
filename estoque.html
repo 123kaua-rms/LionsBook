@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LionBook - ESTOQUE</title>
+  <link rel="stylesheet" href="style.estoque.css" />
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <img src="imagens/logo.png" alt="LionBook Logo" />
+      <h1>LionBook - <span>ESTOQUE</span></h1>
+    </header>
+
+    <form id="cadastroForm">
+      
+      <div class="input-container">
+        <input type="text" placeholder="TÍTULO" name="titulo" id="titulo" required />
+        <button type="button" id="abrirListaBtn" title="Abrir lista">
+          <img src="imagens/seta.png" alt="Seta" class="icone-seta" />
+        </button>
+        <ul id="listaTitulos" class="lista-opcoes"></ul>
+      </div>
+
+      <div class="input-container">
+        <input type="text" placeholder="TIPO DE MOVIMENTAÇÃO" name="movimentacao" required />
+        <button type="button" id="abrirListaBtn" title="Abrir lista">
+          <img src="imagens/seta.png" alt="Seta" class="icone-seta" />
+        </button>
+        <ul id="listaTitulos" class="lista-opcoes"></ul>
+      </div>
+    
+      <input type="text" placeholder="QUANTIDADE" name="quantidade" required />
+      <input type="text" placeholder="DATA" name="data" required />
+
+      <div class="buttons">
+        <button type="submit">SALVAR</button>
+        <button type="button" id="cancelarBtn">CANCELAR</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="script.estoque.js"></script>
+</body>
+</html>
+

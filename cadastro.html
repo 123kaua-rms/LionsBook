@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LionBook - Cadastro</title>
+  <link rel="stylesheet" href="style.cadastro.css" />
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <img src="imagens/logo.png" alt="LionBook Logo" />
+      <h1>LionBook - <span>CADASTRO</span></h1>
+    </header>
+
+    <form id="cadastroForm">
+      <input type="text" placeholder="TÍTULO" name="titulo" required />
+      <input type="number" placeholder="QUANTIDADE" name="quantidade" required />
+      <input type="text" placeholder="ISBN" name="isbn" required />
+      <input type="text" placeholder="DATA DE PUBLICAÇÃO" name="dataPublicacao" required />
+
+      <div class="buttons">
+        <button type="submit">CADASTRAR</button>
+        <button type="button" id="cancelarBtn">CANCELAR</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="script.cadastro.js"></script>
+</body>
+</html>
